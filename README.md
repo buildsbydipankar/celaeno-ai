@@ -69,7 +69,7 @@ Powered by **Google Gemini Live API**, offline **Vosk** wake-word detection, **J
 ### Voice & AI Studio
 | Feature | Details |
 | :--- | :--- |
-| **8 Bot Modes** | `celaeno` · `max mode` · `nova mode` · `mj empathy` · `eleven voice` · `dev copilot` · `study tutor` · `live translator` |
+| **8 Bot Modes** | **`celaeno.ai` (All-in-One combined mode)** · `max mode` · `nova mode` · `mj empathy` · `eleven voice` · `dev copilot` · `study tutor` · `live translator` |
 | **8 Built-in Voices** | `Aoede`, `Charon`, `Kore`, `Fenrir`, `Puck`, `Leda`, `Orus`, `Zephyr` with **all / female / male** filters and live audio previews |
 | **Pitch & Speed Control** | Real hardware sliders via `AudioTrack.playbackParams` (`0.70x–1.30x` pitch · `0.75x–1.35x` speed) |
 | **Speaking Tones** | `warm` · `professional` · `concise` · `playful` · `calm` |
